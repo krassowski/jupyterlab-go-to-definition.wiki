@@ -23,3 +23,10 @@ There are some shortcomings though:
   - if it is a simple variable do not bother the kernel
   - this has to be a blacklist to enable discovery of symbols imported via `import *`;
 - a timeout is needed so that we do not wait forever - then it's better to fall back to static analysis.
+
+
+### The bright future with LSP
+
+- https://github.com/wylieconlon/lsp-editor-adapter
+- https://langserver.org/
+- https://microsoft.github.io/language-server-protocol/implementors/servers/
